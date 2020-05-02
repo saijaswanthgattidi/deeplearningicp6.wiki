@@ -39,6 +39,8 @@ visualize the input, noisy input and reconstructed representation (denoised outp
 
 ![](https://github.com/saijaswanthgattidi/deeplearningicp6/blob/master/icp6/screenshots/question3/2.png)
 
+![](https://github.com/saijaswanthgattidi/deeplearningicp6/blob/master/icp6/screenshots/question3/3.png)
+
 
 plot loss and accuracy using the history object
 
